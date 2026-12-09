@@ -81,7 +81,7 @@ footer{border-top:1px solid var(--line);margin-top:2rem;padding-top:1rem;color:v
   <div class="panel" id="trial-plot"></div>
 </section>
 <noscript>Enable JavaScript to explore the dashboard. The repository also includes a static results dashboard.</noscript>
-<footer>Saved predictions from public EEG recordings. <a href="https://github.com/mmunonz/EEG---BCI/blob/main/DASHBOARD.md">GitHub dashboard</a> · <a href="https://github.com/mmunonz/EEG---BCI/blob/main/project/build-article.md">Build article</a></footer>
+<footer>Saved predictions from public EEG recordings. <a href="https://github.com/mmunonz/EEG-BCI/blob/main/DASHBOARD.md">GitHub dashboard</a> · <a href="https://github.com/mmunonz/EEG-BCI/blob/main/project/build-article.md">Build article</a></footer>
 </main>
 <script type="application/json" id="experiment-data">{{DATA}}</script>
 <script>
