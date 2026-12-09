@@ -5,7 +5,7 @@ Martín Muñoz’s TKS Focus project uses public EEG recordings to test whether 
 | Stage | What to open |
 | --- | --- |
 | Learn | [Why a BCI Trained Today Can Fail Tomorrow](https://mmunonz.substack.com/p/why-a-bci-trained-today-can-fail) |
-| Build | [Forward-day notebook](notebooks/executed/02_Build_forward_day_baseline.ipynb) · [Saved results](results/baseline/) |
+| Build | [Build article](project/build-article.md) · [Forward-day notebook](notebooks/executed/02_Build_forward_day_baseline.ipynb) · [Saved results](results/baseline/) |
 | Iterate | [Alignment article](project/iterate-article.md) · [Alignment notebook](notebooks/executed/03_Iterate_prefix_only_alignment.ipynb) |
 | Create | [Recalibration article](project/create-article.md) · [Policy results](project/create-summary.csv) · [Adviser notebook](notebooks/executed/04_Create_recalibration_adviser.ipynb) |
 
