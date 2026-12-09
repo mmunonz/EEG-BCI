@@ -36,7 +36,7 @@ python run_project.py
 
 The preparation commands download public datasets 2a and 2b through MOABB. The downloaded signals and caches stay local. Subsequent runs use those caches, save new result folders, and reuse the frozen Create settings. To check just the included result files, run `python verify_project.py`.
 
-## Learning and editing
+## Notebooks
 
 To run the notebooks, register the kernel in the project’s Jupyter folder and launch JupyterLab from the repository root:
 
@@ -66,9 +66,7 @@ The notebook kernel is named **BCI Focus Lab**. A first notebook launch may prin
 
 **Alignment comparison:** first 40 eligible day-2 trials form the fixed adaptation prefix. Target label budgets: 0, 4, 8, 16, 32, selected chronologically with identical indices for each method. Both methods use the same remaining day-2 test trials. EA independently whitens source recordings with their source reference and target recordings with the unlabelled prefix reference. Relative eigenvalue floor: 1e-10 of the maximum eigenvalue. The zero-target-label condition still uses labelled source trials. No hyperparameters are selected using the target test set.
 
-All filtering is offline, using MOABB's filtering pipeline. Even a time-ordered replay of saved predictions does not establish that a live causal implementation would have identical signals, latency, or performance. The UI says recorded-data replay. The alignment experiment is exploratory; do not claim novelty, total calibration minutes saved, clinical benefit, or live closed-loop control.
-
-The preceding paragraph describes **Build and Iterate**. Create has its own causal added software filter and protocol, below.
+Build and Iterate use MOABB’s offline filtering. The alignment experiment is exploratory and evaluates decoding performance on recorded trials. Measurements of live control, clinical outcomes and calibration time would require a different study.
 
 ## Create: a recalibration adviser
 
@@ -88,7 +86,7 @@ The preceding paragraph describes **Build and Iterate**. Create has its own caus
 
 ## Project documents
 
-[Project materials](project/) include the main research report, Iterate and Create write-ups, demo scripts, summary CSVs and figures. Download the HTML files and open them in a browser to see the embedded figures and references. [Saved results](results/) include the official reproduction and the final Build, Iterate and Create runs.
+[Project materials](project/) include the research report, Iterate and Create write-ups, a dashboard walkthrough, summary CSVs and figures. Download the HTML files and open them in a browser to see the embedded figures and references. [Saved results](results/) include the official reproduction and the final Build, Iterate and Create runs.
 
 ## Folders
 
@@ -98,7 +96,7 @@ The preceding paragraph describes **Build and Iterate**. Create has its own caus
 - `reference/`: unmodified official MOABB example and source provenance.
 - `notebooks/`: learning notebooks.
 - `protocols/`: predeclared Create rules and frozen settings.
-- `project/`: report, article drafts, demo scripts, figures and summary evidence.
+- `project/`: report, write-ups, dashboard walkthrough, figures and summary evidence.
 - `logs/`: local dashboard logs.
 - `.venv/`: isolated installed libraries.
 
@@ -115,3 +113,5 @@ The dashboard binds only to 127.0.0.1 and Streamlit usage telemetry is disabled.
 - [Jayaram and Barachant: MOABB paper](https://doi.org/10.1088/1741-2552/aadea0)
 
 The reference example is authored by Alexandre Barachant and Sylvain Chevallier and distributed under BSD-3-Clause. Its original source header is preserved. Cite the dataset and MOABB when sharing scientific results. The workflow's exact downloaded files and checksums are in `reference/provenance.json`.
+
+AI tools assisted with the software implementation and documentation.

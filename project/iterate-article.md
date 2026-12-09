@@ -1,4 +1,4 @@
-# I aligned EEG across days. The decoder did not reliably improve.
+# Does Euclidean alignment improve decoding across days?
 
 Martín Muñoz · TKS Focus
 

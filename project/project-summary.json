@@ -1,25 +1,21 @@
 {
-  "overview": "The local research software, experiments and draft materials are ready. Your own understanding, recordings and expert feedback are still part of completing TKS Focus.",
+  "overview": "Cross-session motor imagery decoding on public EEG recordings.",
   "stages": [
     {
       "stage": "Learn",
-      "status": "Published article",
-      "remaining": "Explain it in your own words; record your demo"
+      "experiment": "Literature review on session shift in EEG"
     },
     {
       "stage": "Build",
-      "status": "Official workflow + nine-person forward-day extension executed",
-      "remaining": "Review article and explain one success and one failure"
+      "experiment": "Official reproduction and forward-day evaluation across nine participants"
     },
     {
       "stage": "Iterate",
-      "status": "90 participant/method/budget scores saved",
-      "remaining": "Explain why alignment can hurt"
+      "experiment": "Euclidean alignment at five label budgets"
     },
     {
       "stage": "Create",
-      "status": "Frozen evaluation: six people, four target sessions each",
-      "remaining": "Review trade-offs; obtain real expert feedback"
+      "experiment": "Five query policies evaluated on six held-out participants"
     }
   ]
 }

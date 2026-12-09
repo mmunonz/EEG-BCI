@@ -26,7 +26,7 @@ def main():
     pidfile = log_dir / "dashboard.json"
     if healthy():
         if not pidfile.exists():
-            raise SystemExit("Port 8501 is already used by another app. Ask Codex to choose another port.")
+            raise SystemExit("Port 8501 is in use. Start the dashboard with: python -m streamlit run app.py --server.port 8502")
     else:
         with (log_dir / "dashboard.log").open("a") as log:
             process = subprocess.Popen(

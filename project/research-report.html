@@ -1,32 +1,27 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BCI Focus: the complete local research project</title><style>body{margin:0;background:#f5f3ed;color:#192b35;font:18px/1.7 Georgia,serif}main{max-width:850px;margin:55px auto;padding:40px;background:white;border-radius:12px}h1,h2,h3,nav,.meta{font-family:system-ui,sans-serif;line-height:1.2}h1{font-size:42px;letter-spacing:-1.5px}h2{margin-top:45px}a{color:#087d78}img{max-width:100%;height:auto}figure{margin:32px 0}figcaption,.meta{font:14px/1.5 system-ui,sans-serif;color:#52646c}table{border-collapse:collapse;width:100%;font:14px/1.5 system-ui,sans-serif;display:block;overflow:auto}td,th{padding:10px;border-bottom:1px solid #dce2e0;text-align:left}blockquote,.note{margin:25px 0;padding:18px;border-left:4px solid #16837a;background:#eff8f5}code{font-size:14px;overflow-wrap:anywhere}li{margin-bottom:9px}@media(max-width:700px){main{margin:0;padding:22px}h1{font-size:32px}}@media print{body{background:white}main{margin:0;padding:10px}a{color:inherit}}</style><main><p class="meta">Martín Muñoz · TKS Focus · Local research project · 8 December 2026</p><h1>BCI Focus: the complete local research project</h1><p>A working Build, Iterate and Create, with results that can be inspected and repeated.</p><div class="note"><strong>Start here:</strong> double-click <code>Start BCI Lab.command</code> in the project folder. Open Results, Create adviser and Project materials. No headset is needed; both datasets are cached.</div>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BCI Focus: the complete local research project</title><style>body{margin:0;background:#f5f3ed;color:#192b35;font:18px/1.7 Georgia,serif}main{max-width:850px;margin:55px auto;padding:40px;background:white;border-radius:12px}h1,h2,h3,nav,.meta{font-family:system-ui,sans-serif;line-height:1.2}h1{font-size:42px;letter-spacing:-1.5px}h2{margin-top:45px}a{color:#087d78}img{max-width:100%;height:auto}figure{margin:32px 0}figcaption,.meta{font:14px/1.5 system-ui,sans-serif;color:#52646c}table{border-collapse:collapse;width:100%;font:14px/1.5 system-ui,sans-serif;display:block;overflow:auto}td,th{padding:10px;border-bottom:1px solid #dce2e0;text-align:left}blockquote,.note{margin:25px 0;padding:18px;border-left:4px solid #16837a;background:#eff8f5}code{font-size:14px;overflow-wrap:anywhere}li{margin-bottom:9px}@media(max-width:700px){main{margin:0;padding:22px}h1{font-size:32px}}@media print{body{background:white}main{margin:0;padding:10px}a{color:inherit}}</style><main><p class="meta">Martín Muñoz · TKS Focus · BCI Focus Lab</p><h1>BCI Focus: the complete local research project</h1><p>A working Build, Iterate and Create, with results that can be inspected and repeated.</p><div class="note">Launch the dashboard to view the saved results and replay predictions. Follow the repository README to prepare the EEG recordings for new runs.</div>
     <h2>One question through four stages</h2><p>How reliably does a motor-imagery decoder transfer to another recording session, and when should it ask for a new label?</p><table class="dataframe">
   <thead>
     <tr style="text-align: right;">
       <th>stage</th>
-      <th>status</th>
-      <th>remaining</th>
+      <th>experiment</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>Learn</td>
-      <td>Published article</td>
-      <td>Explain it in your own words; record your demo</td>
+      <td>Literature review on session shift in EEG</td>
     </tr>
     <tr>
       <td>Build</td>
-      <td>Official workflow + nine-person forward-day extension executed</td>
-      <td>Review article and explain one success and one failure</td>
+      <td>Official reproduction and forward-day evaluation across nine participants</td>
     </tr>
     <tr>
       <td>Iterate</td>
-      <td>90 participant/method/budget scores saved</td>
-      <td>Explain why alignment can hurt</td>
+      <td>Euclidean alignment at five label budgets</td>
     </tr>
     <tr>
       <td>Create</td>
-      <td>Frozen evaluation: six people, four target sessions each</td>
-      <td>Review trade-offs; obtain real expert feedback</td>
+      <td>Five query policies evaluated on six held-out participants</td>
     </tr>
   </tbody>
 </table>
@@ -82,7 +77,7 @@
 </table>
     <p>Primary comparison, drift + confidence minus periodic: -0.55 percentage points; descriptive paired participant bootstrap interval [-1.04, -0.13]. Actual labels requested differ. No claim of clinical efficacy or calibration time saved follows.</p>
     <p>The drift policy requests only 10 labels across 24 target sessions. Its balanced accuracy is close to the no-query policy (81.8%); this prototype does not demonstrate clear added value from the detector.</p>
-    <h2>What is reproducible</h2><ul><li>All nine people in each public dataset are cached locally.</li><li>New runs preserve results and save manifests, experiment code, package versions and split indices. Existing runs are never overwritten.</li><li>Create settings and code hashes were frozen before held-out scoring. Repeat evaluations use those same settings.</li><li>Integrity tests cover causal filtering, source/prefix/test separation, hidden labels, future perturbation, query ordering, budgets and random seeds.</li><li>Notebook 04 explains and replays the Create. Notebook 05 audits the final evidence.</li></ul><h2>What these experiments cannot establish</h2><ul>
+    <h2>What is reproducible</h2><ul><li>The README explains how to download and prepare both public datasets.</li><li>New runs preserve results and save manifests, experiment code, package versions and split indices. Existing runs are never overwritten.</li><li>Create settings and code hashes were frozen before held-out scoring. Repeat evaluations use those same settings.</li><li>Integrity tests cover causal filtering, source/prefix/test separation, hidden labels, future perturbation, query ordering, budgets and random seeds.</li><li>Notebook 04 explains and replays the Create. Notebook 05 audits the final evidence.</li></ul><h2>What these experiments cannot establish</h2><ul>
     <li>These are stored cued motor-imagery recordings, not free thought reading, new participants or a live control experiment.</li>
     <li>Build and Iterate use offline filtering. Create adds a causal software filter, but the original acquisition system and the replay are still not a new end-to-end live BCI.</li>
     <li>The 40-trial prefix is an acquisition cost even though its labels are hidden. Fewer label reveals do not establish minutes saved or less human effort.</li>
@@ -92,5 +87,4 @@
     <li>Artifacts are retained. Good scores can partly reflect unwanted signal structure; no clinical or safety claim follows.</li>
     <li>Only six people are in the Create holdout. Thresholds, architecture and conclusions may not generalize. The holdout is an internal participant split in one dataset.</li>
     <li>Euclidean alignment and active querying are established ideas. The contribution here is their inspectable implementation and comparison in a student project, not invention of those methods.</li></ul>
-    <h2>Your remaining work</h2><p>Use the learning checklist and record the demo yourself. Write your Build article from the saved evidence, collect feedback from the relevant TKS reviewers and experts, and confirm your actual cohort deadlines. </p>
     <h2>Exact evidence locations</h2><ul><li>baseline: <code>results/baseline/20261208T174749Z-5f1ec4</code></li><li>alignment: <code>results/alignment/20261208T174759Z-989b14</code></li><li>create-evaluation: <code>results/create-evaluation/20261208T174828Z-8a56b1</code></li></ul><p>The machine-readable <code>evidence.json</code> records these exact runs and aggregate values.</p><h2>Sources</h2><ol><li><a href="https://www.bbci.de/competition/iv/desc_2a.pdf">Brunner et al. — original dataset 2a description</a></li><li><a href="https://www.bbci.de/competition/iv/desc_2b.pdf">Leeb et al. — original dataset 2b description</a></li><li><a href="https://doi.org/10.1088/1741-2552/aadea0">Jayaram & Barachant (2018) — MOABB</a></li><li><a href="https://doi.org/10.1109/TBME.2019.2913914">He & Wu (2020) — Euclidean alignment</a></li><li><a href="https://moabb.neurotechx.com/docs/auto_examples/paradigm_examples/plot_cross_session_motor_imagery.html">Official MOABB cross-session example</a></li><li><a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.sosfilt.html">SciPy — causal SOS filter implementation</a></li><li><a href="https://scikit-learn.org/stable/modules/generated/sklearn.discriminant_analysis.LinearDiscriminantAnalysis.html">scikit-learn — LDA and shrinkage</a></li></ol></main></html>

@@ -15,7 +15,7 @@ st.markdown("### Can yesterday’s EEG decoder work tomorrow?")
 st.caption("Real public EEG · Recorded-data experiments · No headset required")
 
 with st.sidebar:
-    st.header("Your research workspace")
+    st.header("Research workspace")
     ready = [s for s in range(1, 10) if lab.cache_file(s).exists()]
     st.metric("Participants ready offline", f"{len(ready)} / 9")
     st.write("**Dataset:** BCI Competition IV 2a")
@@ -24,7 +24,6 @@ with st.sidebar:
     ready_2b = sum(create_lab.cache_file(s).exists() for s in range(1, 10))
     st.metric("Create participants ready", f"{ready_2b} / 9")
     st.info("Build → Iterate → Create. Start with the results already saved, then replay individual decisions.")
-    st.caption("All data and results stay in Documents → Codex → BCI Focus Lab.")
     st.link_button("Dataset description", "https://www.bbci.de/competition/iv/desc_2a.pdf")
     st.link_button("Official MOABB example", "https://moabb.neurotechx.com/docs/auto_examples/paradigm_examples/plot_cross_session_motor_imagery.html")
 
@@ -40,13 +39,13 @@ start, explore, experiments, replay, results, create, portfolio = st.tabs(
 with start:
     left, right = st.columns([1.3, 1])
     with left:
-        st.subheader("Your complete local project")
+        st.subheader("Cross-session EEG decoding")
         st.write("Train a decoder on a participant’s first recording day. Evaluate it on that same person’s second day.")
         st.markdown("""
 1. Open **Explore EEG** to understand a recorded trial.
 2. Open **Results** for the completed nine-participant Build and Iterate experiments.
 3. Open **Create adviser** for the recalibration prototype and held-out evaluation.
-4. Open **Project materials** for the report, article drafts and video walkthrough.
+4. Open **Project materials** for the report, write-ups and dashboard walkthrough.
 """)
         if len(ready) == 9:
             st.success("All nine participants are downloaded and prepared. The core experiments can run offline.")
@@ -57,7 +56,6 @@ with start:
         st.subheader("What this can establish")
         st.write("Whether a decoding method transfers between two existing recording sessions, and which participants benefit.")
         st.write("The replay uses stored EEG and predictions. It does not measure live cursor control, user feedback, comfort, or clinical benefit.")
-        st.caption("A disappointing score is a valid result. There is no target score to engineer toward.")
         current = lab.latest_run("baseline")
         if current:
             st.success("A verified baseline run is available in Results.")
@@ -279,7 +277,7 @@ with create:
         st.info("The Create evaluation is being prepared. Reopen this tab when the run finishes.")
 
 with portfolio:
-    st.subheader("Your research and presentation materials")
+    st.subheader("Reports and figures")
     report_dir = lab.ROOT / "project"
     status_file = report_dir / "project-summary.json"
     if status_file.exists():
@@ -287,17 +285,16 @@ with portfolio:
         st.write(summary["overview"])
         st.dataframe(pd.DataFrame(summary["stages"]), hide_index=True, width="stretch")
         for title, file in [("Full project report", "research-report.html"),
-                            ("Iterate article draft", "iterate-article.html"),
-                            ("Create article draft", "create-article.html"),
-                            ("Demo script and learning checklist", "demo-and-learning.html")]:
+                            ("Iterate write-up", "iterate-article.html"),
+                            ("Create write-up", "create-article.html"),
+                            ("Dashboard walkthrough", "demo-and-learning.html")]:
             path = report_dir / file
             if path.exists():
                 st.download_button(title, path.read_bytes(), file, "text/html", key=file)
         for file in ["build-results.png", "iterate-results.png", "create-results.png"]:
             if (report_dir / file).exists():
                 st.image(str(report_dir / file))
-        st.caption("Article drafts describe the measured results. Read and revise them in your own voice before sharing. Your own demo recording and expert feedback still need your participation.")
     else:
         st.info("Project reports are being generated from the completed experiment results.")
     st.markdown("**Learning notebooks:** open the folder’s **Open Notebooks.command**, then work through notebooks 00–05.")
-    st.link_button("Your published Learn article", "https://mmunonz.substack.com/p/why-a-bci-trained-today-can-fail")
+    st.link_button("Learn article", "https://mmunonz.substack.com/p/why-a-bci-trained-today-can-fail")
