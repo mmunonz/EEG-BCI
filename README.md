@@ -2,6 +2,10 @@
 
 Martín Muñoz’s TKS Focus project uses public EEG recordings to test whether a motor imagery decoder can tell imagined left and right hand movements apart on a later recording day.
 
+**[Open the results dashboard on GitHub](DASHBOARD.md)** · **[Interactive dashboard file](docs/index.html)**
+
+For participant filters and trial replay, open the interactive file on GitHub, click **Download raw file**, then open the saved HTML in your browser. Run `python make_dashboard.py` to refresh the exports after updating the project results.
+
 | Stage | What to open |
 | --- | --- |
 | Learn | [Why a BCI Trained Today Can Fail Tomorrow](https://mmunonz.substack.com/p/why-a-bci-trained-today-can-fail) |
