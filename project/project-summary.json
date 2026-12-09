@@ -1,0 +1,25 @@
+{
+  "overview": "The local research software, experiments and draft materials are ready. Your own understanding, recordings and expert feedback are still part of completing TKS Focus.",
+  "stages": [
+    {
+      "stage": "Learn",
+      "status": "Published article",
+      "remaining": "Explain it in your own words; record your demo"
+    },
+    {
+      "stage": "Build",
+      "status": "Official workflow + nine-person forward-day extension executed",
+      "remaining": "Review article and explain one success and one failure"
+    },
+    {
+      "stage": "Iterate",
+      "status": "90 participant/method/budget scores saved",
+      "remaining": "Explain why alignment can hurt"
+    },
+    {
+      "stage": "Create",
+      "status": "Frozen evaluation: six people, four target sessions each",
+      "remaining": "Review trade-offs; obtain real expert feedback"
+    }
+  ]
+}

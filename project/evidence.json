@@ -1,0 +1,129 @@
+{
+  "generated_utc": "2026-12-08T17:48:35.889219+00:00",
+  "result_runs": {
+    "baseline": "results/baseline/20261208T174749Z-5f1ec4",
+    "alignment": "results/alignment/20261208T174759Z-989b14",
+    "create-evaluation": "results/create-evaluation/20261208T174828Z-8a56b1"
+  },
+  "baseline": [
+    {
+      "pipeline": "CSP + LDA",
+      "roc_auc": 0.8411136831275721,
+      "balanced_accuracy": 0.775462962962963
+    },
+    {
+      "pipeline": "Covariance + tangent space + LR",
+      "roc_auc": 0.8671982167352538,
+      "balanced_accuracy": 0.7847222222222222
+    }
+  ],
+  "alignment": [
+    {
+      "target_labels": 0,
+      "method": "CSP + LDA",
+      "roc_auc": 0.8277833043303509,
+      "balanced_accuracy": 0.7562684351634901
+    },
+    {
+      "target_labels": 0,
+      "method": "EA + CSP + LDA",
+      "roc_auc": 0.824619330145289,
+      "balanced_accuracy": 0.7568850340042842
+    },
+    {
+      "target_labels": 4,
+      "method": "CSP + LDA",
+      "roc_auc": 0.8265912589121369,
+      "balanced_accuracy": 0.7588391955897197
+    },
+    {
+      "target_labels": 4,
+      "method": "EA + CSP + LDA",
+      "roc_auc": 0.8228521578675729,
+      "balanced_accuracy": 0.7604213425412093
+    },
+    {
+      "target_labels": 8,
+      "method": "CSP + LDA",
+      "roc_auc": 0.8310315013496663,
+      "balanced_accuracy": 0.7626005398665406
+    },
+    {
+      "target_labels": 8,
+      "method": "EA + CSP + LDA",
+      "roc_auc": 0.821948086945004,
+      "balanced_accuracy": 0.7519487263808389
+    },
+    {
+      "target_labels": 16,
+      "method": "CSP + LDA",
+      "roc_auc": 0.8290979844069004,
+      "balanced_accuracy": 0.7707378632794837
+    },
+    {
+      "target_labels": 16,
+      "method": "EA + CSP + LDA",
+      "roc_auc": 0.8206318996268435,
+      "balanced_accuracy": 0.7483346807159854
+    },
+    {
+      "target_labels": 32,
+      "method": "CSP + LDA",
+      "roc_auc": 0.8397057224939825,
+      "balanced_accuracy": 0.791644446271404
+    },
+    {
+      "target_labels": 32,
+      "method": "EA + CSP + LDA",
+      "roc_auc": 0.8345265662752407,
+      "balanced_accuracy": 0.765861708298507
+    }
+  ],
+  "create": [
+    {
+      "policy": "No queries",
+      "roc_auc": 0.8912766203703703,
+      "balanced_accuracy": 0.8177430555555555,
+      "labels_requested": 0.0,
+      "query_fraction": 0.0
+    },
+    {
+      "policy": "Periodic",
+      "roc_auc": 0.8912063657407407,
+      "balanced_accuracy": 0.8238888888888889,
+      "labels_requested": 16.0,
+      "query_fraction": 0.14666666666666667
+    },
+    {
+      "policy": "Random",
+      "roc_auc": 0.8905849922839506,
+      "balanced_accuracy": 0.820787037037037,
+      "labels_requested": 16.0,
+      "query_fraction": 0.14666666666666667
+    },
+    {
+      "policy": "Confidence",
+      "roc_auc": 0.8908188657407408,
+      "balanced_accuracy": 0.8214583333333333,
+      "labels_requested": 11.041666666666666,
+      "query_fraction": 0.1035069444444444
+    },
+    {
+      "policy": "Drift + confidence",
+      "roc_auc": 0.891453125,
+      "balanced_accuracy": 0.8184374999999999,
+      "labels_requested": 0.4166666666666667,
+      "query_fraction": 0.003819444444444433
+    }
+  ],
+  "drift_minus_periodic": {
+    "mean": -0.00545138888888889,
+    "bootstrap_95_ci": [
+      -0.010416666666666649,
+      -0.0012847222222222194
+    ],
+    "participants": 6,
+    "resamples": 10000,
+    "seed": 42
+  }
+}

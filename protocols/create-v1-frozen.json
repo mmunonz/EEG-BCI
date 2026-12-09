@@ -1,0 +1,17 @@
+{
+  "frozen_utc": "2026-12-08T17:36:49.075755+00:00",
+  "protocol_sha256": "1b0d7dbb490a3a5372d4125fd21ae5a82d887ff62636efb72ff2e44aebd1e1ac",
+  "create_code_sha256": "cb49db7ee141f52d36e6d75687aa466890c886163e666f01da6890e654f6cb96",
+  "development_run": "results/create-development/20261208T173645Z-78f9ed",
+  "selected": {
+    "Confidence": {
+      "confidence": 0.6,
+      "drift": 1.0
+    },
+    "Drift + confidence": {
+      "confidence": 0.75,
+      "drift": 1.0
+    }
+  },
+  "statement": "Frozen before any evaluation-participant scores were computed; internal split, not external preregistration."
+}

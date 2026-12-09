@@ -1,0 +1,17 @@
+[
+  {
+    "file": "plot_cross_session_motor_imagery.py",
+    "url": "https://moabb.neurotechx.com/docs/_downloads/2c7daa9cad24568f4eaa6c6fac36dd5c/plot_cross_session_motor_imagery.py",
+    "sha256": "6fb3059d6122856638be199cfa921652acf59f0e6b886111c4d7deefc4d9af03"
+  },
+  {
+    "file": "plot_cross_session_motor_imagery.ipynb",
+    "url": "https://moabb.neurotechx.com/docs/_downloads/846c627146b8b580609ce7662075b0e9/plot_cross_session_motor_imagery.ipynb",
+    "sha256": "72962696c91d04f03582108cdb72eb4eccbd6462cda614f2629d496003bb40d2"
+  },
+  {
+    "file": "LICENSE-MOABB",
+    "url": "https://raw.githubusercontent.com/NeuroTechX/moabb/v1.7.2/LICENSE",
+    "sha256": "64c3cde9a791b726bea169ed5816a233cabfa93c92c033ff44c125b996659eea"
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "kind": "create-development",
+  "subjects": [
+    1,
+    2,
+    3
+  ],
+  "status": "complete",
+  "started_utc": "2026-12-08T17:36:45.982272+00:00",
+  "preprocessing": "causal 8–30Hz, cue+0.5–3.5s, three EEG channels",
+  "environment": {
+    "python": "3.13.14",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+    "packages": {
+      "moabb": "1.7.2",
+      "mne": "1.13.2",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.0.6",
+      "scikit-learn": "1.9.1",
+      "pyriemann": "0.12"
+    }
+  },
+  "code_sha256": "51b7c824e633e0a6d8e5402a1564fe449cb5cb74e486886c33b54da231c48b6f",
+  "seed": 42,
+  "artifact_policy": "retain all trials returned by MOABB; no extra rejection",
+  "protocol": {
+    "version": 1,
+    "dataset": "BNCI2014_004 / BCI Competition IV 2b",
+    "development_subjects": [
+      1,
+      2,
+      3
+    ],
+    "evaluation_subjects": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "channels": [
+      "C3",
+      "Cz",
+      "C4"
+    ],
+    "band_hz": [
+      8,
+      30
+    ],
+    "butterworth_order": 4,
+    "filter": "causal scipy.signal.sosfilt, zero state at each MOABB raw run",
+    "epoch_seconds_after_cue": [
+      0.5,
+      3.5
+    ],
+    "prefix_trials": 40,
+    "source": "all strictly earlier sessions of the same participant; no target labels from other policies",
+    "targets": "sessions 2 through 5 in chronological order; reset learner and budget each session",
+    "alignment": "each source session separately; target reference fixed to first 40 unlabelled trials",
+    "decoder": "three aligned log-variance features, LDA(lsqr, shrinkage=auto)",
+    "budget_cap": 16,
+    "query_spacing": "at most one label in each of 16 consecutive test blocks",
+    "drift_window": 8,
+    "drift_threshold_candidates": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "confidence_threshold_candidates": [
+      0.6,
+      0.75
+    ],
+    "random_seeds": [
+      17,
+      43,
+      91
+    ],
+    "selection": "max mean development-participant balanced accuracy minus 0.1 * labels/test_trials; ties use fewer labels then earlier candidate",
+    "primary_outcome": "balanced accuracy, equal session then participant weighting",
+    "secondary_outcome": "ROC-AUC and actual labels requested; random seeds averaged within session",
+    "label_oracle": "known instructed labels hidden until after prediction and query decision; all test trials scored",
+    "artifacts": "retain all valid windows, no additional artifact rejection; no EOG features",
+    "scope": "offline replay with causal added software filter, not a live or clinical validation"
+  },
+  "create_code_sha256": "cb49db7ee141f52d36e6d75687aa466890c886163e666f01da6890e654f6cb96",
+  "finished_utc": "2026-12-08T17:36:49.063646+00:00"
+}

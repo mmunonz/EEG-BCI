@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Brunner et al. — original dataset 2a description",
+    "url": "https://www.bbci.de/competition/iv/desc_2a.pdf",
+    "checked_date": "2026-12-08"
+  },
+  {
+    "title": "Leeb et al. — original dataset 2b description",
+    "url": "https://www.bbci.de/competition/iv/desc_2b.pdf",
+    "checked_date": "2026-12-08"
+  },
+  {
+    "title": "Jayaram & Barachant (2018) — MOABB",
+    "url": "https://doi.org/10.1088/1741-2552/aadea0",
+    "checked_date": "2026-12-08"
+  },
+  {
+    "title": "He & Wu (2020) — Euclidean alignment",
+    "url": "https://doi.org/10.1109/TBME.2019.2913914",
+    "checked_date": "2026-12-08"
+  },
+  {
+    "title": "Official MOABB cross-session example",
+    "url": "https://moabb.neurotechx.com/docs/auto_examples/paradigm_examples/plot_cross_session_motor_imagery.html",
+    "checked_date": "2026-12-08"
+  },
+  {
+    "title": "SciPy — causal SOS filter implementation",
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.sosfilt.html",
+    "checked_date": "2026-12-08"
+  },
+  {
+    "title": "scikit-learn — LDA and shrinkage",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.discriminant_analysis.LinearDiscriminantAnalysis.html",
+    "checked_date": "2026-12-08"
+  }
+]

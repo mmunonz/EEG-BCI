@@ -1,0 +1,25 @@
+{
+  "verified_utc": "2026-12-09T05:13:00.793257+00:00",
+  "status": "passed",
+  "cached_participants": {
+    "dataset_2a": 0,
+    "dataset_2b": 0
+  },
+  "frozen_module_hashes": {
+    "lab.py": "51b7c824e633e0a6d8e5402a1564fe449cb5cb74e486886c33b54da231c48b6f",
+    "create_lab.py": "cb49db7ee141f52d36e6d75687aa466890c886163e666f01da6890e654f6cb96"
+  },
+  "baseline_scores": 18,
+  "alignment_scores": 90,
+  "create_session_policy_seed_scores": 168,
+  "audited_create_predictions": 18760,
+  "executed_notebooks": 6,
+  "integrity_tests": 8,
+  "result_runs": {
+    "baseline": "results/baseline/20261208T174749Z-5f1ec4",
+    "alignment": "results/alignment/20261208T174759Z-989b14",
+    "create-evaluation": "results/create-evaluation/20261208T174828Z-8a56b1"
+  },
+  "dashboard_url": "http://127.0.0.1:8501",
+  "frozen_code_sha256": "cb49db7ee141f52d36e6d75687aa466890c886163e666f01da6890e654f6cb96"
+}

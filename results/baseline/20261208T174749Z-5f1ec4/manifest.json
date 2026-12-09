@@ -1,0 +1,42 @@
+{
+  "kind": "baseline",
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "status": "complete",
+  "started_utc": "2026-12-08T17:47:49.844465+00:00",
+  "preprocessing": {
+    "fmin": 8.0,
+    "fmax": 30.0,
+    "tmin": 0.5,
+    "tmax": 3.5
+  },
+  "environment": {
+    "python": "3.13.14",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+    "packages": {
+      "moabb": "1.7.2",
+      "mne": "1.13.2",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.0.6",
+      "scikit-learn": "1.9.1",
+      "pyriemann": "0.12"
+    }
+  },
+  "code_sha256": "51b7c824e633e0a6d8e5402a1564fe449cb5cb74e486886c33b54da231c48b6f",
+  "seed": 42,
+  "artifact_policy": "retain all trials returned by MOABB; no extra rejection",
+  "purpose": "Forward-day extension of the official MOABB workflow; not an exact reproduction",
+  "split": "earlier session trains; later session tests; no target adaptation",
+  "differences_from_official": "8–30 Hz, 0.5–3.5 s; per-trial centering; forward only; LR max_iter=1000",
+  "finished_utc": "2026-12-08T17:47:59.385364+00:00"
+}

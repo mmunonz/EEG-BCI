@@ -1,0 +1,52 @@
+{
+  "kind": "alignment",
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "status": "complete",
+  "started_utc": "2026-12-08T17:47:59.386254+00:00",
+  "preprocessing": {
+    "fmin": 8.0,
+    "fmax": 30.0,
+    "tmin": 0.5,
+    "tmax": 3.5
+  },
+  "environment": {
+    "python": "3.13.14",
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+    "packages": {
+      "moabb": "1.7.2",
+      "mne": "1.13.2",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.0.6",
+      "scikit-learn": "1.9.1",
+      "pyriemann": "0.12"
+    }
+  },
+  "code_sha256": "51b7c824e633e0a6d8e5402a1564fe449cb5cb74e486886c33b54da231c48b6f",
+  "seed": 42,
+  "artifact_policy": "retain all trials returned by MOABB; no extra rejection",
+  "status_note": "Exploratory offline adaptation; not live closed-loop validation",
+  "prefix_trials": 40,
+  "target_label_budgets": [
+    0,
+    4,
+    8,
+    16,
+    32
+  ],
+  "split": "first 40 target left/right trials are prefix; all later trials are fixed test set",
+  "alignment": "source reference: source only; target reference: unlabelled prefix only",
+  "numerical_policy": "eigenvalue floor at 1e-10 of maximum eigenvalue",
+  "model_selection": "fixed settings, no hyperparameter search on target/test trials",
+  "finished_utc": "2026-12-08T17:48:28.033009+00:00"
+}
