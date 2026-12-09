@@ -4,7 +4,7 @@ Recorded left- and right-hand motor imagery across sessions.
 
 ### Interactive version
 
-[Open the dashboard file](docs/index.html) and click **Download raw file**. Open the saved HTML file to filter by participant or replay saved predictions. It runs offline and needs no Python installation.
+[Open the live dashboard](https://mmunonz.github.io/EEG-BCI/) to filter by participant or replay saved predictions. For offline use, download the [HTML file](docs/index.html) and open it in your browser.
 
 ## Build
 

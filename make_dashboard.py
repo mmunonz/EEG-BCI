@@ -49,9 +49,9 @@ def build():
     markdown = [
         "# EEG BCI dashboard",
         "Recorded left- and right-hand motor imagery across sessions.",
-        "### Interactive version\n\n[Open the dashboard file](docs/index.html) and click **Download raw file**. "
-        "Open the saved HTML file to filter by participant or replay saved predictions. "
-        "It runs offline and needs no Python installation.",
+        "### Interactive version\n\n[Open the live dashboard](https://mmunonz.github.io/EEG-BCI/) "
+        "to filter by participant or replay saved predictions. "
+        "For offline use, download the [HTML file](docs/index.html) and open it in your browser.",
     ]
     for name, question, image, alt, links in stages:
         markdown.extend([f"## {name}\n\n{question}", f"![{alt}](project/{image})", links])
